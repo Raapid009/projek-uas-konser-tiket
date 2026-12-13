@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Form pemesanan dan riwayat tiket konser KonserFest.">
+  <title>Pesanan Saya | KonserFest</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header"><nav class="navbar container" aria-label="Navigasi utama">
+    <a class="brand" href="index.html"><span class="brand-mark">♫</span> Konser<span>Fest</span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Buka menu">☰</button>
+    <ul class="nav-links" id="navLinks"><li><a href="index.html">Beranda</a></li><li><a href="konser.html">Daftar Konser</a></li><li><a class="active" href="pesanan.html">Pesanan Saya</a></li></ul>
+    <a class="nav-cta" href="konser.html">Cari Konser</a>
+  </nav></header>
+
+  <main class="page-main">
+    <section class="page-banner"><div class="container"><p class="eyebrow">AMANKAN TEMPATMU</p><h1>Pemesanan <span>Tiket</span></h1><p>Isi data dengan benar untuk memesan tiket konser pilihanmu.</p></div></section>
+    <section class="section container booking-layout">
+      <div class="form-panel">
+        <div class="panel-heading"><p class="eyebrow">FORMULIR PEMBELI</p><h2>Detail Pemesanan</h2><p>Kolom bertanda * wajib diisi.</p></div>
+        <form id="bookingForm" novalidate>
+          <label for="buyerName">Nama lengkap *</label><input id="buyerName" name="buyerName" type="text" placeholder="Masukkan nama lengkap" required minlength="3">
+          <label for="buyerEmail">Alamat email *</label><input id="buyerEmail" name="buyerEmail" type="email" placeholder="nama@email.com" required>
+          <label for="buyerPhone">Nomor telepon *</label><input id="buyerPhone" name="buyerPhone" type="tel" placeholder="08xxxxxxxxxx" required pattern="[0-9]{10,13}">
+          <label for="concertSelect">Pilih konser *</label><select id="concertSelect" name="concert" required><option value="">-- Pilih konser --</option></select>
+          <label for="ticketCategory">Kategori tiket *</label><select id="ticketCategory" name="category" required><option value="">-- Pilih kategori --</option><option value="Regular">Regular - Rp150.000</option><option value="VIP">VIP - Rp350.000</option><option value="VVIP">VVIP - Rp550.000</option></select>
+          <label for="ticketQty">Jumlah tiket *</label><input id="ticketQty" name="quantity" type="number" min="1" max="5" value="1" required>
+          <div class="total-box"><span>Estimasi total pembayaran</span><strong id="estimatedTotal">Rp0</strong></div>
+          <button class="btn btn-primary btn-full" type="submit">Konfirmasi Pemesanan →</button>
+          <p class="form-message" id="formMessage" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+      <aside class="info-panel"><div class="info-icon">♫</div><p class="eyebrow">INFORMASI</p><h3>Satu tiket, banyak cerita.</h3><p>Pastikan nama, email, dan nomor telepon sudah benar. Data pesanan demo disimpan di LocalStorage browser ini.</p><ul><li>✓ Maksimal 5 tiket per pesanan</li><li>✓ Pilih kategori sesuai kebutuhan</li><li>✓ Cek pesanan di halaman ini</li></ul></aside>
+    </section>
+    <section class="section container order-section"><div class="section-heading"><div><p class="eyebrow">RIWAYAT TRANSAKSI</p><h2>Pesanan <span>Tersimpan</span></h2></div><button class="btn btn-danger-soft" id="clearOrders" type="button">Hapus Semua</button></div><div id="orderList" class="orders-list"></div></section>
+  </main>
+  <footer class="footer"><div class="container footer-inner"><a class="brand" href="index.html">♫ Konser<span>Fest</span></a><p>© 2026 KonserFest</p></div></footer>
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script><script src="js/data.js"></script><script src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="KonserFest - informasi konser musik dan pemesanan tiket.">
+  <title>KonserFest | Beranda</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar container" aria-label="Navigasi utama">
+      <a class="brand" href="index.html"><span class="brand-mark">♫</span> konser <span>Fest</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Buka menu">☰</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a class="active" href="index.html">Beranda</a></li>
+        <li><a href="konser.html">Daftar Konser</a></li>
+        <li><a href="pesanan.html">Pesanan Saya</a></li>
+      </ul>
+      <a class="nav-cta" href="konser.html">Beli Tiket</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-content">
+        <p class="eyebrow">MUSIC • MOMENTS • MEMORIES</p>
+        <h1>Rasakan Musiknya.<br><span>Hidupkan Momennya.</span></h1>
+        <p class="hero-desc">Temukan konser musik favoritmu dan amankan tiketnya dengan mudah bersama KonserFest.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="konser.html">Jelajahi Konser <span>→</span></a>
+          <a class="btn btn-outline" href="#unggulan">Lihat konser unggulan</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>10+</strong><small>Konser pilihan</small></div>
+          <div><strong>5K+</strong><small>Penonton</small></div>
+          <div><strong>100%</strong><small>Pengalaman seru</small></div>
+        </div>
+      </div>
+      <div class="hero-orb orb-one"></div><div class="hero-orb orb-two"></div>
+      <div class="hero-note">LIVE<br><b>LOUDER</b></div>
+    </section>
+
+    <section class="section container" id="unggulan">
+      <div class="section-heading">
+        <div><p class="eyebrow">JANGAN SAMPAI TERLEWAT</p><h2>Konser <span>Unggulan</span></h2></div>
+        <a class="text-link" href="konser.html">Lihat semua konser →</a>
+      </div>
+      <div class="concert-grid" id="featuredConcerts"></div>
+    </section>
+
+    <section class="benefit-band">
+      <div class="container benefit-grid">
+        <div><span class="benefit-icon">♫</span><h3>Pilihan Musik</h3><p>Beragam genre dan pengalaman konser.</p></div>
+        <div><span class="benefit-icon">✓</span><h3>Pemesanan Mudah</h3><p>Pesan tiket langsung dari website.</p></div>
+        <div><span class="benefit-icon">▣</span><h3>Data Tersimpan</h3><p>Riwayat pesanan tersimpan di browser.</p></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer"><div class="container footer-inner"><a class="brand" href="index.html">♫ Konser<span>Fest</span></a><p> KonserFest 2026 </p></div></footer>
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
